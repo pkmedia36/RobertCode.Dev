@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Robert Matovu Wandera | About Me</title>
+<meta name="description" content="About Robert Matovu Wandera, Frontend Web Developer & UI/UX Designer with HTML, CSS, JS, Bootstrap, React.js, WordPress expertise.">
+<meta name="keywords" content="Robert Matovu Wandera, Frontend Developer, UI UX Designer, Web Developer, React.js, Bootstrap, WordPress">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+<style>
+body{margin:0;font-family:'Poppins',sans-serif;background:#0a0a0a;color:white;overflow-x:hidden;}
+.navbar{background:rgba(0,0,0,0.7);backdrop-filter:blur(12px);}
+.navbar-brand{font-weight:700;color:#00fffa;font-size:22px;}
+.nav-link{color:white !important;margin-left:10px;}
+.nav-link:hover{color:#00fffa !important;}
+#bgCanvas,#sphereCanvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-5;}
+.section{padding:100px 0;}
+.hero{text-align:center;margin-top:100px;}
+.hero h1{font-size:60px;text-shadow:0 0 20px #00fffa;}
+.hero p{font-size:22px;margin-top:15px;}
+.btn-neon{border:2px solid #00fffa;padding:12px 30px;border-radius:30px;color:#00fffa;transition:0.4s;}
+.btn-neon:hover{background:#00fffa;color:black;box-shadow:0 0 25px #00fffa;}
+.card-glass{background:rgba(255,255,255,0.05);backdrop-filter:blur(12px);border-radius:20px;padding:25px;margin-bottom:30px;transition:0.5s;position:relative;}
+.card-glass:hover{transform:scale(1.03) rotateZ(1deg);box-shadow:0 0 50px #00fffa;}
+.timeline{position:relative;margin:50px 0;}
+.timeline::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:4px;height:100%;background:#00fffa;}
+.timeline-event{position:relative;width:50%;padding:20px 40px;transition:0.6s;}
+.timeline-event.left{left:0;text-align:right;}
+.timeline-event.right{left:50%;}
+.timeline-event::before{content:"";position:absolute;top:20px;width:20px;height:20px;background:#00fffa;border-radius:50%;border:4px solid #0a0a0a;}
+.timeline-event.left::before{right:-10px;}
+.timeline-event.right::before{left:-10px;}
+.timeline-event:hover{transform:scale(1.05);box-shadow:0 0 40px #00fffa;}
+footer{background:#050505;padding:40px;text-align:center;}
+footer a{color:#00fffa;margin:0 10px;text-decoration:none;}
+.stats{display:flex;justify-content:center;gap:50px;margin-top:50px;}
+.stat-box{text-align:center;}
+.stat-box h2{font-size:40px;color:#00fffa;}
+.stat-box p{font-size:18px;color:white;}
+</style>
+</head>
+
+<body>
+
+<!-- 3D BACKGROUNDS -->
+<canvas id="bgCanvas"></canvas>
+<canvas id="sphereCanvas"></canvas>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="index.html">RobertCode.Dev</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="section hero">
+<div data-aos="fade-up">
+<h1>Hi, I'm Robert Matovu Wandera</h1>
+<p>Frontend Web Developer & UI/UX Designer. I create stunning websites with modern technologies.</p>
+<a href="contact.html" class="btn btn-neon mt-3">Hire Me</a>
+</div>
+</section>
+
+<!-- SKILL SPHERE -->
+<section class="section text-center">
+<div class="container" data-aos="fade-up">
+<h2>Interactive Skill Sphere</h2>
+<p>Hover and rotate the sphere to explore my skills</p>
+</div>
+</section>
+
+<!-- EXPERIENCE TIMELINE -->
+<section class="section">
+<div class="container">
+<h2 class="text-center mb-5" data-aos="fade-up">Experience & Education</h2>
+
+<div class="timeline">
+<div class="timeline-event left" data-aos="fade-right">
+<h5>Frontend Developer - Freelance</h5><small>2024 - Present</small>
+<p>Creating responsive websites & interactive UI/UX solutions using modern frontend tech.</p>
+</div>
+<div class="timeline-event right" data-aos="fade-left">
+<h5>Bachelor of Computer Science</h5><small>2019 - 2023</small>
+<p>Studied Web Development, UI/UX Design, and Software Engineering principles.</p>
+</div>
+<div class="timeline-event left" data-aos="fade-right" data-aos-delay="100">
+<h5>React.js Projects</h5><small>2023 - Present</small>
+<p>Developed component-based, interactive React.js web apps.</p>
+</div>
+<div class="timeline-event right" data-aos="fade-left" data-aos-delay="100">
+<h5>WordPress & UI/UX Designer</h5><small>2022 - Present</small>
+<p>Designed custom WordPress sites and optimized UI/UX for client projects.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CAREER STATS -->
+<section class="section text-center">
+<div class="container">
+<div class="stats">
+<div class="stat-box" data-aos="fade-up">
+<h2 class="counter" data-target="50">0</h2>
+<p>Projects Completed</p>
+</div>
+<div class="stat-box" data-aos="fade-up" data-aos-delay="100">
+<h2 class="counter" data-target="10">0</h2>
+<p>Clients Worked</p>
+</div>
+<div class="stat-box" data-aos="fade-up" data-aos-delay="200">
+<h2 class="counter" data-target="5">0</h2>
+<p>Years Experience</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Robert Matovu Wandera</p>
+<div>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="skills.html">Skills</a>
+<a href="contact.html">Contact</a>
+</div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init({duration:1200,once:true});
+
+// COUNTER ANIMATION
+const counters = document.querySelectorAll('.counter');
+counters.forEach(counter=>{
+const updateCounter=()=>{
+const target=+counter.getAttribute('data-target');
+const count=+counter.innerText;
+const increment=target/200;
+if(count<target){counter.innerText=Math.ceil(count+increment);setTimeout(updateCounter,15);}
+else{counter.innerText=target;}
+};
+updateCounter();
+});
+</script>
+
+<!-- THREE.JS 3D PARTICLE BACKGROUND -->
+<script>
+const canvas=document.getElementById("bgCanvas");
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(75,window.innerWidth/window.innerHeight,0.1,1000);
+const renderer=new THREE.WebGLRenderer({canvas,alpha:true});
+renderer.setSize(window.innerWidth,window.innerHeight);
+let particles=[];
+for(let i=0;i<300;i++){
+let geo=new THREE.SphereGeometry(0.15,6,6);
+let mat=new THREE.MeshBasicMaterial({color:0x00fffa});
+let p=new THREE.Mesh(geo,mat);
+p.position.set((Math.random()-0.5)*80,(Math.random()-0.5)*80,(Math.random()-0.5)*80);
+scene.add(p);particles.push(p);}
+camera.position.z=40;
+function animate(){requestAnimationFrame(animate);
+particles.forEach(p=>{p.rotation.x+=0.001;p.rotation.y+=0.002;});
+renderer.render(scene,camera);}
+animate();
+</script>
+
+<!-- THREE.JS 3D SKILL SPHERE -->
+<script>
+const sphereCanvas=document.getElementById("sphereCanvas");
+const sphereScene=new THREE.Scene();
+const sphereCamera=new THREE.PerspectiveCamera(75,window.innerWidth/window.innerHeight,0.1,1000);
+const sphereRenderer=new THREE.WebGLRenderer({canvas:sphereCanvas,alpha:true});
+sphereRenderer.setSize(window.innerWidth,window.innerHeight);
+
+const sphereGeo=new THREE.IcosahedronGeometry(6,2);
+const sphereMat=new THREE.MeshBasicMaterial({color:0x00fffa,wireframe:true});
+const skillSphere=new THREE.Mesh(sphereGeo,sphereMat);
+sphereScene.add(skillSphere);
+sphereCamera.position.z=25;
+
+// Rotate sphere with mouse
+document.addEventListener('mousemove',(e)=>{
+skillSphere.rotation.y=(e.clientX/window.innerWidth)*Math.PI;
+skillSphere.rotation.x=(e.clientY/window.innerHeight)*Math.PI;
+});
+
+function animateSphere(){requestAnimationFrame(animateSphere);
+skillSphere.rotation.y+=0.003;
+skillSphere.rotation.x+=0.002;
+sphereRenderer.render(sphereScene,sphereCamera);}
+animateSphere();
+</script>
+
+</body>
+</html>

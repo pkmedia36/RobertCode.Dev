@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact | Robert Matovu Wandera</title>
+
+<meta name="description" content="Contact Robert Matovu Wandera – Frontend Developer, UI/UX Designer. Hire me for modern websites, responsive web design, and professional development projects.">
+
+<meta name="keywords" content="Robert Matovu Wandera, Contact, Frontend Developer, UI UX Designer, Web Developer, Hire Web Developer, Portfolio">
+
+<meta name="author" content="Robert Matovu Wandera">
+
+<link rel="canonical" href="contact.html">
+
+<!-- Bootstrap -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Google Font -->
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- AOS Animation -->
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+<!-- Three.js -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+
+<style>
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0a0a0a;
+color:white;
+overflow-x:hidden;
+}
+
+/* Navbar */
+
+.navbar{
+background:rgba(0,0,0,0.85);
+backdrop-filter:blur(10px);
+}
+
+.navbar-brand{
+font-weight:700;
+color:#00fffa;
+}
+
+.nav-link{
+color:white !important;
+margin-left:10px;
+}
+
+.nav-link:hover{
+color:#00fffa !important;
+}
+
+/* Hero */
+
+.hero{
+position:relative;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+overflow:hidden;
+}
+
+.hero-video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+opacity:0.4;
+z-index:-2;
+}
+
+.hero-overlay{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+z-index:-1;
+}
+
+.hero h1{
+font-size:3rem;
+color:#00fffa;
+text-shadow:0 0 20px #00fffa;
+}
+
+.hero p{
+font-size:1.3rem;
+}
+
+/* Contact Section */
+
+.contact-section{
+padding:100px 20px;
+}
+
+.contact-card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(12px);
+padding:40px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,255,250,0.2);
+transition:0.4s;
+}
+
+.contact-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 40px #00fffa;
+}
+
+.form-control{
+background:rgba(255,255,255,0.08);
+border:none;
+color:white;
+}
+
+.form-control:focus{
+box-shadow:0 0 10px #00fffa;
+background:rgba(255,255,255,0.1);
+color:white;
+}
+
+.btn-neon{
+border:2px solid #00fffa;
+color:#00fffa;
+font-weight:600;
+padding:10px 25px;
+}
+
+.btn-neon:hover{
+background:#00fffa;
+color:black;
+box-shadow:0 0 25px #00fffa;
+}
+
+/* Social Section */
+
+.social-section{
+text-align:center;
+padding:80px 20px;
+}
+
+.social-section a{
+margin:10px;
+padding:10px 20px;
+border:2px solid #00fffa;
+color:#00fffa;
+text-decoration:none;
+display:inline-block;
+transition:0.4s;
+}
+
+.social-section a:hover{
+background:#00fffa;
+color:black;
+}
+
+/* Projects */
+
+.projects{
+padding:80px 20px;
+text-align:center;
+}
+
+.project-card{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:20px;
+margin:15px;
+display:inline-block;
+width:230px;
+transition:0.4s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 40px #00fffa;
+}
+
+.project-card a{
+color:#00fffa;
+text-decoration:none;
+font-weight:600;
+}
+
+/* 3D Canvas */
+
+#threeCanvas{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+z-index:-3;
+pointer-events:none;
+}
+
+/* Footer */
+
+footer{
+background:#050505;
+padding:40px;
+text-align:center;
+}
+
+footer a{
+color:#00fffa;
+margin:10px;
+text-decoration:none;
+}
+
+footer a:hover{
+text-decoration:underline;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<canvas id="threeCanvas"></canvas>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">RobertCode.Dev</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+<li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<video autoplay muted loop playsinline class="hero-video">
+
+<source src="assests/videos/star-waves back.mp4">
+
+</video>
+
+<div class="hero-overlay"></div>
+
+<div class="container">
+
+<h1 data-aos="zoom-in">Let's Work Together</h1>
+
+<p data-aos="fade-up">
+Have a project in mind? Let's build something amazing.
+</p>
+
+</div>
+
+</section>
+
+<!-- Contact Form -->
+
+<section class="contact-section container">
+
+<div class="row justify-content-center">
+
+<div class="col-lg-6">
+
+<div class="contact-card" data-aos="fade-up">
+
+<h3 class="text-center mb-4">Send Me a Message</h3>
+
+<form>
+
+<input type="text" class="form-control mb-3" placeholder="Your Name" required>
+
+<input type="email" class="form-control mb-3" placeholder="Your Email" required>
+
+<input type="text" class="form-control mb-3" placeholder="Subject">
+
+<textarea class="form-control mb-3" rows="5" placeholder="Your Message"></textarea>
+
+<div class="text-center">
+
+<button class="btn btn-neon">Send Message</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Social Media -->
+
+<section class="social-section">
+
+<h2 data-aos="fade-up">Connect With Me</h2>
+
+<a href="#">LinkedIn</a>
+<a href="#">GitHub</a>
+<a href="#">Twitter</a>
+<a href="#">Portfolio</a>
+
+</section>
+
+<!-- Projects -->
+
+<section class="projects">
+
+<h2 data-aos="fade-up">My Projects</h2>
+
+<div class="project-card" data-aos="fade-up">
+<a href="projects.html#project1">E-Commerce Website</a>
+</div>
+
+<div class="project-card" data-aos="fade-up">
+<a href="projects.html#project2">Restaurant Website</a>
+</div>
+
+<div class="project-card" data-aos="fade-up">
+<a href="projects.html#project3">Portfolio Website</a>
+</div>
+
+<div class="project-card" data-aos="fade-up">
+<a href="projects.html#project4">React App</a>
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p>© 2026 Robert Matovu Wandera</p>
+
+<div>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+</footer>
+
+<!-- Scripts -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+AOS.init({duration:1200,once:true});
+</script>
+
+<!-- 3D Animation -->
+
+<script>
+
+const canvas=document.getElementById('threeCanvas');
+
+const scene=new THREE.Scene();
+
+const camera=new THREE.PerspectiveCamera(
+75,
+window.innerWidth/window.innerHeight,
+0.1,
+1000
+);
+
+const renderer=new THREE.WebGLRenderer({
+canvas:canvas,
+alpha:true
+});
+
+renderer.setSize(window.innerWidth,window.innerHeight);
+
+camera.position.z=50;
+
+let shapes=[];
+
+for(let i=0;i<50;i++){
+
+const geometry=new THREE.TorusGeometry(0.5,0.2,16,100);
+
+const material=new THREE.MeshBasicMaterial({color:0x00fffa});
+
+const mesh=new THREE.Mesh(geometry,material);
+
+mesh.position.set(
+(Math.random()-0.5)*80,
+(Math.random()-0.5)*80,
+(Math.random()-0.5)*80
+);
+
+scene.add(mesh);
+
+shapes.push(mesh);
+
+}
+
+function animate(){
+
+requestAnimationFrame(animate);
+
+shapes.forEach(shape=>{
+shape.rotation.x+=0.004;
+shape.rotation.y+=0.005;
+});
+
+renderer.render(scene,camera);
+
+}
+
+animate();
+
+</script>
+
+</body>
+</html>
